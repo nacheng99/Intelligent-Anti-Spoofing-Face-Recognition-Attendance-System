@@ -1,5 +1,6 @@
-<img width="1536" height="1024" alt="ChatGPT Image 2026年3月6日 23_31_18" src="https://github.com/user-attachments/assets/9aa81762-7a52-4f44-9510-71f867ad2294" /># Intelligent-Anti-Spoofing-Face-Recognition-Attendance-System
+# Intelligent-Anti-Spoofing-Face-Recognition-Attendance-System
 智能防伪活体人脸考勤系统：基于人脸识别 + 活体检测的双重验证智能考勤管理系统，有效防止照片/视频伪造攻击，适用于企业、工厂、办公室等场景的智能化考勤管理。
+![Uploading system.png…]()
 
 📋 项目结构
     PythonProject/
